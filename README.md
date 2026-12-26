@@ -21,7 +21,8 @@ Building practical AI-driven tools and reusable AI skills for indie game develop
 
 | Project | Category | Highlights |
 | :--- | :--- | :--- |
-| **[stylized-2d-to-3d-fbx](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx)** | 🎮 GameDev AI Skill | 100% local, zero cloud GPU cost AI Agent Skill & Blender/Python pipeline for turning 2D game concept art into stylized 3D external-texture FBX assets — with native **RPG Developer Bakin** support, custom `.cg` stylized PBR shader, and automated 2D-vs-3D QC. |
+| **[stylized-2d-to-3d-fbx](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx)** | 🎮 GameDev AI Skill | 100% local, zero cloud GPU cost AI Agent Skill & Blender/Python pipeline for turning 2D game concept art into stylized 3D external-texture FBX assets — with native **RPG Developer Bakin** support (`Awen_stylized_pbr.cg`) and automated 2D-vs-3D QC. |
+| **[awen-lan-share](https://github.com/AwenAINotes/awen-lan-share)** | 🛠️ Practical Utility | Zero-dependency bidirectional LAN file & folder sharing tool built purely with Python 3 stdlib — Tkinter GUI + headless CLI + offline Web UI, 256 KB streaming I/O, HTTP `Range`, zero-temp-disk ZIPs, and LAN clipboard notes. |
 
 ---
 
@@ -52,8 +53,8 @@ Building practical AI-driven tools and reusable AI skills for indie game develop
 ### Open-Source Roadmap
 
 - [x] **[stylized-2d-to-3d-fbx](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx)** — Local Blender + Python 2D-to-3D stylized FBX skill & RPG Developer Bakin shader (`v0.1.0`)
-- [ ] **More GameDev AI Skills** — Expanding reusable Agent Skills for RPG Developer Bakin, Blender & Python workflows
-- [ ] **AI Practical Micro-Tools** — Focused, ready-to-use desktop and CLI utilities built with AI
+- [x] **[awen-lan-share](https://github.com/AwenAINotes/awen-lan-share)** — Zero-dependency Python LAN bidirectional file & clipboard sharing utility (`v0.1.0`)
+- [ ] **More GameDev AI Skills & Practical Utilities** — Continuously shipping modular Agent Skills and lightweight developer tools
 
 ---
 
