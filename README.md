@@ -11,9 +11,17 @@
 Building practical AI-driven tools and reusable AI skills for indie game development.
 
 [![X (Twitter)](https://img.shields.io/badge/X-@AwenAINotes-111111?style=flat-square&logo=x&logoColor=white)](https://x.com/AwenAINotes)
-[![Focus](https://img.shields.io/badge/Focus-AI%20Tools%20%26%20GameDev%20Skills-2563EB?style=flat-square)](#what-im-building)
+[![Focus](https://img.shields.io/badge/Focus-AI%20Tools%20%26%20GameDev%20Skills-2563EB?style=flat-square)](#featured-projects)
 
 </div>
+
+---
+
+### Featured Projects
+
+| Project | Category | Highlights |
+| :--- | :--- | :--- |
+| **[stylized-2d-to-3d-fbx](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx)** | 🎮 GameDev AI Skill | 100% local, zero cloud GPU cost AI Agent Skill & Blender/Python pipeline for turning 2D game concept art into stylized 3D external-texture FBX assets — with native **RPG Developer Bakin** support, custom `.cg` stylized PBR shader, and automated 2D-vs-3D QC. |
 
 ---
 
@@ -43,7 +51,8 @@ Building practical AI-driven tools and reusable AI skills for indie game develop
 
 ### Open-Source Roadmap
 
-- [ ] **GameDev AI Skills** — Modular Agent Skills & Blender/Python asset workflows for RPG Developer Bakin
+- [x] **[stylized-2d-to-3d-fbx](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx)** — Local Blender + Python 2D-to-3D stylized FBX skill & RPG Developer Bakin shader (`v0.1.0`)
+- [ ] **More GameDev AI Skills** — Expanding reusable Agent Skills for RPG Developer Bakin, Blender & Python workflows
 - [ ] **AI Practical Micro-Tools** — Focused, ready-to-use desktop and CLI utilities built with AI
 
 ---
