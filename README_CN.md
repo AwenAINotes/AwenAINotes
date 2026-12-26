@@ -21,7 +21,8 @@
 
 | 项目 | 方向 | 核心亮点 |
 | :--- | :--- | :--- |
-| **[stylized-2d-to-3d-fbx](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx)** | 🎮 游戏开发 AI 技能 | 100% 本地零算力费用：将 2D 游戏原画高保真还原为风格化 3D 外链贴图 FBX 的 AI Agent 技能与 Blender/Python 工具箱，原生适配 **RPG Developer Bakin**（附定制 `.cg` 风格化 PBR 着色器）及自动化 2D-vs-3D 质检。 |
+| **[stylized-2d-to-3d-fbx](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx)** | 🎮 游戏开发 AI 技能 | 100% 本地零算力费用：将 2D 游戏原画高保真还原为风格化 3D 外链贴图 FBX 的 AI Agent 技能与 Blender/Python 工具箱，原生适配 **RPG Developer Bakin**（附定制 `Awen_stylized_pbr.cg` 着色器）及自动化 2D-vs-3D 质检。 |
+| **[awen-lan-share](https://github.com/AwenAINotes/awen-lan-share)** | 🛠️ 实用小工具 | 零第三方依赖、纯 Python 3 标准库实现的局域网双向文件共享工具：桌面控制面板 + 命令行双模式 + 纯离线响应式网页端，支持流式上传下载、断点续传、零临时盘流式 ZIP 与局域网文字互传。 |
 
 ---
 
@@ -52,8 +53,8 @@
 ### 开源计划
 
 - [x] **[stylized-2d-to-3d-fbx](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx)** — 本地 Blender + Python 2D 转风格化 3D FBX 技能与 Bakin 着色器（`v0.1.0`）
-- [ ] **更多游戏开发 AI 技能** — 持续沉淀面向 RPG Developer Bakin、Blender 与 Python 的模块化 Agent Skills
-- [ ] **AI 实用小工具** — 聚焦高频痛点、开箱即用的桌面端与命令行效率工具
+- [x] **[awen-lan-share](https://github.com/AwenAINotes/awen-lan-share)** — 零依赖 Python 局域网双向文件与文字共享工具（`v0.1.0`）
+- [ ] **更多游戏开发 AI 技能与实用小工具** — 持续沉淀模块化 Agent Skills 与轻量级效率软件
 
 ---
 
