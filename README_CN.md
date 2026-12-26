@@ -1,0 +1,53 @@
+<div align="right">
+  <a href="./README.md">English</a> | <strong>简体中文</strong>
+</div>
+
+<div align="center">
+
+# 你好，我是 Awen 👋
+
+**独立开发者 · AI 实用小工具 & 游戏开发 AI 工作流**
+
+专注用 AI 打造开箱即用的实用软件，以及面向独立游戏开发的可复用 AI 技能与自动化管线。
+
+[![X (Twitter)](https://img.shields.io/badge/X-@AwenAINotes-111111?style=flat-square&logo=x&logoColor=white)](https://x.com/AwenAINotes)
+[![Focus](https://img.shields.io/badge/Focus-AI%20%E5%B7%A5%E5%85%B7%20%26%20%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91%20AI%20%E6%8A%80%E8%83%BD-2563EB?style=flat-square)](#核心开源方向)
+
+</div>
+
+---
+
+### 核心开源方向
+
+| 方向 | 内容说明 |
+| :--- | :--- |
+| 🛠️ **AI 实用小工具** | 结合 AI 开发的轻量级实用软件与自动化工具，解决日常效率与开发流程中的高频痛点。 |
+| 🎮 **游戏开发 AI 技能** | 围绕 **RPG Developer Bakin**、**Blender** 与 **Python** 打造的可复用 Agent Skills、提示词工程与 2D/3D 美术资产自动化管线。 |
+
+---
+
+### 核心技术栈与工具链
+
+**AI 与 Agent 开发**
+
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-18181B?style=flat-square)
+
+**游戏开发、3D 与脚本**
+
+![RPG Developer Bakin](https://img.shields.io/badge/RPG%20Developer%20Bakin-7C3AED?style=flat-square)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+---
+
+### 开源计划
+
+- [ ] **游戏开发 AI 技能合集** — 面向 RPG Developer Bakin、Blender 与 Python 的模块化 Agent Skills 与资产管线
+- [ ] **AI 实用小工具** — 聚焦高频痛点、开箱即用的桌面端与命令行效率工具
+
+---
+
+### 联系与关注
+
+欢迎在 X 上关注我，持续分享 AI 实战笔记、游戏开发工作流与开源小工具：**[@AwenAINotes](https://x.com/AwenAINotes)**
