@@ -11,9 +11,17 @@
 专注用 AI 打造开箱即用的实用软件，以及面向独立游戏开发的可复用 AI 技能与自动化管线。
 
 [![X (Twitter)](https://img.shields.io/badge/X-@AwenAINotes-111111?style=flat-square&logo=x&logoColor=white)](https://x.com/AwenAINotes)
-[![Focus](https://img.shields.io/badge/Focus-AI%20%E5%B7%A5%E5%85%B7%20%26%20%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91%20AI%20%E6%8A%80%E8%83%BD-2563EB?style=flat-square)](#核心开源方向)
+[![Focus](https://img.shields.io/badge/Focus-AI%20%E5%B7%A5%E5%85%B7%20%26%20%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91%20AI%20%E6%8A%80%E8%83%BD-2563EB?style=flat-square)](#精选开源项目)
 
 </div>
+
+---
+
+### 精选开源项目
+
+| 项目 | 方向 | 核心亮点 |
+| :--- | :--- | :--- |
+| **[stylized-2d-to-3d-fbx](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx)** | 🎮 游戏开发 AI 技能 | 100% 本地零算力费用：将 2D 游戏原画高保真还原为风格化 3D 外链贴图 FBX 的 AI Agent 技能与 Blender/Python 工具箱，原生适配 **RPG Developer Bakin**（附定制 `.cg` 风格化 PBR 着色器）及自动化 2D-vs-3D 质检。 |
 
 ---
 
@@ -43,7 +51,8 @@
 
 ### 开源计划
 
-- [ ] **游戏开发 AI 技能合集** — 面向 RPG Developer Bakin、Blender 与 Python 的模块化 Agent Skills 与资产管线
+- [x] **[stylized-2d-to-3d-fbx](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx)** — 本地 Blender + Python 2D 转风格化 3D FBX 技能与 Bakin 着色器（`v0.1.0`）
+- [ ] **更多游戏开发 AI 技能** — 持续沉淀面向 RPG Developer Bakin、Blender 与 Python 的模块化 Agent Skills
 - [ ] **AI 实用小工具** — 聚焦高频痛点、开箱即用的桌面端与命令行效率工具
 
 ---
